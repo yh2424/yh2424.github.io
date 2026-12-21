@@ -52,6 +52,21 @@ hero-slides:
   </div>
 </section>
 
+<section class="sec" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Latest</span>
+      <h2>News</h2>
+    </div>
+    <div class="news-grid">
+      {%- for post in site.posts limit: 3 %}
+      {% include news-card.html post=post %}
+      {%- endfor %}
+    </div>
+    <p class="sec-foot"><a class="btn-a ghost" href="{{ '/news/' | relative_url }}">All news →</a></p>
+  </div>
+</section>
+
 <section class="sec" id="sing">
   <div class="wrap">
     <div class="sing-head-row">
@@ -85,21 +100,6 @@ hero-slides:
       <p>설계한 소자를 우리 클린룸에서 제작하고, 우리 측정실에서 바로 검증합니다.</p>
     </div>
     {% include facilities.html %}
-  </div>
-</section>
-
-<section class="sec" id="news">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Latest</span>
-      <h2>News</h2>
-    </div>
-    <div class="news-grid">
-      {%- for post in site.posts limit: 3 %}
-      {% include news-card.html post=post %}
-      {%- endfor %}
-    </div>
-    <p class="sec-foot"><a class="btn-a ghost" href="{{ '/news/' | relative_url }}">All news →</a></p>
   </div>
 </section>
 
