@@ -4,8 +4,8 @@ title: Younghyun Kim, Ph.D.
 share-description: "Younghyun Kim, Associate Professor at Hanyang University ERICA, leads ASDL research on integrated photonics and advanced packaging for AI semiconductors."
 eyebrow: Principal Investigator
 name-local: 김영현 · 金榮現
-position: Associate Professor
-affiliation: School of Semiconductor Convergence Engineering, BK21 FOUR ERICA-ACE Center, College of Advanced Technology and Convergence, Hanyang University ERICA
+position: "Associate Professor, Hanyang University ERICA<br>Visiting Scientist, MIT (2026–)"
+affiliation: School of Semiconductor Convergence Engineering, BK21 FOUR ERICA-ACE Center, College of Advanced Technology and Convergence
 portrait: /assets/img/hero/asdl-2638-portrait.jpg
 email: younghyunkim@hanyang.ac.kr
 links:
@@ -20,53 +20,94 @@ links:
   - label: ResearchGate
     url: https://www.researchgate.net/profile/Younghyun_Kim4
 ---
-<!---
+{% comment %}
+Private notes. Liquid removes this block when the site is built, so it is not in the page HTML
+(an HTML comment would be). The GitHub repository itself is public.
 #### Technical Advisor, PhotoniSol, Inc.
 #### Director of Neuromorphic Materials and Devices, Pebble-Square, Inc.
---->
+{% endcomment %}
 
-## EDUCATION
-- Ph.D. in Electrical Engineering, University of Tokyo (2015)
-- M.E. in Electrical Engineering, University of Tokyo (2012)
-- B.E. in Electrical Engineering, University of Tokushima (2010)
+Younghyun Kim leads the AI Semiconductor Driving Laboratory (ASDL) at Hanyang University ERICA. His group develops silicon photonic devices and photonic packaging for co-packaged optics (CPO) in AI and data-center systems. A central effort is SiN-on-Glass (SING), which builds silicon nitride photonic circuits directly on glass panels for optical interconnects between AI chiplets. The group also works on oxide-semiconductor memory devices.
+{: .lead}
 
-## TEACHING
-#### Conference 
-- (Technical Seminar) 2025 Advanced Photonic Packaging Technology Seminar @ Hanyang University ERICA (sponsored by the Next-Generation Intelligent Semiconductor Program), Aug. 18 2025. [[Link]](/2025-08-18-2025-%EC%B2%A8%EB%8B%A8-%EA%B4%91%ED%8C%A8%ED%82%A4%EC%A7%95-%EA%B8%B0%EC%88%A0-%EC%84%B8%EB%AF%B8%EB%82%98/)
-- (Tutorial) The Optical Society of Korea (OSK) Summer Conference 2025 — “From Wafer to Co-Packaged Optics: A Tutorial on Silicon Photonics Integration,” Jul. 9 2025. [[Link]](/2025-07-09-OPC2025Prof/)
-- (Tutorial) The Optical Society of Korea (OSK) Winter Conference 2024 — “Harmonizing Light and Silicon: The Art of Integration in Silicon Photonics,” Feb. 15 2024. [[Link]](/2024-02-15-OSKtutorial/)
-- (Tutorial) Conference on Optoelectronics and Optical Communications (COOC 2023) — “Silicon Photonics: Fabrication and Integration Process,” Jun. 1 2023. [[Link]](/2023-06-01-COOCtutorial/)
+## Education
 
-#### Lecture 
-- (Undergraduate) Optoelectronic Devices, Optical Communication Engineering, Semiconductor Device Physics, Semiconductor Device Processing, Engineering Programming, Electromagnetics, Display Engineering
-- (Graduate) Integrated Optics, Advanced CMOS Technology, Semiconductor Advanced Packaging
+{% comment %}
+Timeline rows: a year line, then ": **Title** · Place", then an optional ": highlight" line.
+Keep one blank line between rows, no indentation, and a blank line between the heading and {: .timeline}.
+{% endcomment %}
+{: .timeline}
+2015
+: **Ph.D., Electrical Engineering** · The University of Tokyo
+: Doctoral Thesis Award, School of Engineering · Japanese Government (MEXT) Scholarship
 
-## HONORS AND AWARD								    
-- 2025년도 Photonics Conference, 한국광학회 기여상 수상 [[Link]](/2025-12-03-PC2025-award/) 
-- 2024년도 Photonics Conference, 한국광학회 기여상 수상 [[Link]](/2024-11-27-PC/) 
-- President’s Award, National Academy of Engineering of Korea (NAEK) — 2021 Campus Patent Universiade Competition (한국공학한림원회장상, 2021년도 캠퍼스 특허 유니버시아드), Nov. 24, 2021 [[Link]](/2021-11-24-CPU/)  
-- Award for Doctoral thesis in School of engineering, March 24 2015  
-- Japan Government Scholarship (MEXT) for Ph.D. student, April 2012 - March 2015  
-- Japan Government Scholarship (MEXT) for M.S. student, April 2010 - Mar 2012  
-- Early Graduation in 3 years (Department Rank 1), March 23, 2010  
-- Best student Awards of Nichia Co. for outstanding academic records, June 25 2009  
-- Best student Awards of Nichia Co. for outstanding academic records, July 3 2008  
-- Award for International Communication of English Ability, July 2 2008  
-- Best student Award for courses in liberal arts, April 24 2008	  
-- Korea-Japan Government Joint Scholarship, March 2006 - March 2010  
+2012
+: **M.E., Electrical Engineering** · The University of Tokyo
+: Japanese Government (MEXT) Scholarship
 
+2010
+: **B.E., Electrical and Electronic Engineering** · The University of Tokushima
+: Korea–Japan Joint Government Scholarship (7th cohort)
+: Graduated in three years, ranked first in the department
 
+## Experience
 
-#### Other links
-- [Linkedin](https://www.linkedin.com/in/younghyun-kim-6806b5119)/  [Researchgate](https://www.researchgate.net/profile/Younghyun_Kim4)/ [Google scholar](https://scholar.google.com/citations?user=-X-RZCgAAAAJ&hl=en)
+{: .timeline}
+2026–Present
+: **Visiting Scientist** · Research Laboratory of Electronics (RLE), MIT
 
-#### Contact
-- E-mail: younghyunkim[at]hanyang.ac.kr
+2024–Present
+: **Associate Professor** · Hanyang University ERICA
+: Leads ASDL — SiN-on-Glass (SING) photonics for co-packaged optics
 
-<!--- 
+2020–2024
+: **Assistant Professor** · Hanyang University ERICA
+
+2018–2020
+: **R&D Engineer**, Silicon Photonics · imec, Belgium
+: Monolithic III-V/Si phase shifters on a 300-mm Si photonics platform
+
+2017–2018
+: **Postdoctoral Researcher** · Yonsei University
+: High-speed Si ring modulators and high-power laser diodes · Alternative military service
+
+2015–2017
+: **Senior Engineer** · Seoul Semiconductor / Seoul Viosys
+: Co-inventor of 14 granted US patents on LED displays · Alternative military service
+
+## Honors & Awards
+
+- Contribution Award, The Optical Society of Korea (2025, 2024) [[2025]](/2025-12-03-PC2025-award/) [[2024]](/2024-11-27-PC/)
+- Faculty Advisor Award (President's Award, National Academy of Engineering of Korea), Campus Patent Universiade (2021) [[Link]](/2021-11-24-CPU/)
+
+## Invited Talks & Tutorials
+
+{: .timeline}
+2026
+: **Invited talk and CPO/LPO panel** · OECC 2026 [[Link]](/2026-07-02-OECC/)
+
+2025
+: **Tutorials** · OSK Summer Conference [[Link]](/2025-07-09-OPC2025Prof/); Advanced Photonic Packaging Technology Seminar, Hanyang University ERICA [[Link]](/2025-08-18-2025-%EC%B2%A8%EB%8B%A8-%EA%B4%91%ED%8C%A8%ED%82%A4%EC%A7%95-%EA%B8%B0%EC%88%A0-%EC%84%B8%EB%AF%B8%EB%82%98/)
+
+2024
+: **Invited talk** · ISMP-IRSP 2024 [[Link]](/2024-11-11-ISMP/); **Tutorial** · OSK Winter Conference [[Link]](/2024-02-15-OSKtutorial/)
+
+2023
+: **Invited talk and tutorial** · COOC 2023 [[Talk]](/2023-06-01-COOCinvited/) [[Tutorial]](/2023-06-01-COOCtutorial/)
+
+## Service
+
+- Technical Program Committee (Optical Passive Devices and Modules), OECC 2026
+- The Optical Society of Korea — Secretary General, Photonics Division; Secretary, Optical Science Division
+- Technical Director, Korean Microelectronics and Packaging Society (KMEPS)
+
+## Teaching
+
+- **Graduate:** Integrated Photonics, Semiconductor Advanced Packaging
+- **Undergraduate:** Optoelectronic Devices, Optical Communication Engineering, Semiconductor Device Physics, Semiconductor Device Processing, Electromagnetics, Display Engineering, Engineering Programming
+
+{% comment %}
+Old images:
 ![image](https://user-images.githubusercontent.com/32427749/127579757-95fe1d97-7820-4485-acfe-42483abd727e.png)
 ![image](https://user-images.githubusercontent.com/32427749/130535244-3c8956f4-23e3-4b1b-92f9-a2343ab566b3.png)
---->
-
-
-
+{% endcomment %}

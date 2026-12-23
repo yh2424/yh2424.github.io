@@ -414,11 +414,28 @@ a.sr-only:focus { position: fixed; left: 16px; top: 12px; width: auto; height: a
 @media (max-width: 760px) { .profile-hero .wrap { grid-template-columns: minmax(0, 1fr); } .profile-hero .portrait { max-width: 260px; } }
 .prose.profile, .prose.cv { max-width: 860px; }
 .prose.profile h2, .prose.cv h2 { font-family: var(--mono); font-weight: 500; font-size: 0.9rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin: 2.6em 0 0.9em; padding-top: 0.9em; border-top: 1px solid var(--line); }
-.prose.profile > h2:first-of-type { margin-top: 0; }
+.prose.profile > h2:first-child { margin-top: 0; }
 .prose.profile h4, .prose.cv h4 { color: var(--fg); font-weight: 600; margin: 1.1em 0 0.3em; }
 .prose.cv h1 { border-top: 0; margin-top: 0; padding-top: 0; }
 .prose.cv h4 + p, .prose.cv h4 + ul { color: var(--fg-2); }
 .page-hero .cta { margin-top: 6px; }
+/* Profile lead paragraph and timeline (Education / Experience / Talks).
+   Markdown: a kramdown definition list with {: .timeline} on the line above it.
+   dt = years · first dd = **Role** · Organization · optional second dd = one-clause highlight. */
+.prose.profile .lead { font-size: 1.12rem; line-height: 1.7; color: var(--fg); margin: 0 0 0.4em; }
+.prose.profile dl.timeline { display: grid; grid-template-columns: minmax(7.5rem, max-content) minmax(0, 1fr); margin: 0 0 1.1em; }
+.prose.profile .timeline dt { grid-column: 1; padding-right: 24px; font: 500 0.8rem/1.65rem var(--mono); letter-spacing: 0.04em; color: var(--accent); }
+.prose.profile .timeline dd { grid-column: 2; margin: 0; min-width: 0; }
+.prose.profile .timeline dt, .prose.profile .timeline dt + dd { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.prose.profile .timeline dt:first-child, .prose.profile .timeline dt:first-child + dd { margin-top: 0; padding-top: 0; border-top: 0; }
+.prose.profile .timeline dd + dd { margin-top: 2px; font-size: 0.9rem; line-height: 1.5; color: var(--fg-2); }
+.prose.profile .timeline dd > p { margin: 0; }
+@media (max-width: 760px) {
+  .prose.profile dl.timeline { grid-template-columns: minmax(0, 1fr); }
+  .prose.profile .timeline dt, .prose.profile .timeline dd { grid-column: 1; }
+  .prose.profile .timeline dt { line-height: 1.5; }
+  .prose.profile .timeline dt + dd { margin-top: 0; padding-top: 0; border-top: 0; }
+}
 
 .sing-big .layers-wrap { display: grid; gap: 10px; min-width: 0; }
 
