@@ -58,14 +58,14 @@ Department of Applied Physics (Joint appointment)
 
 
 
-<!-- 
+{% comment %}
 #### CEO (Founder), Aug 2025 - Present
 YKPhotonics, Inc. 
 #### CSO, Feb 2026 - Present
 Fotolynx, Inc. 
 #### Technical Advisor, Mar 2024 - Present
 PhotoniSol, Inc. 
--->
+{% endcomment %}
 
 
 #### IMEC, R&D Engineer, Jul 2018 - Aug 2020
@@ -133,7 +133,7 @@ Korea-Japan Government Joint Scholarship, March 2006 - March 2010
 
 
 
-<!--
+{% comment %}
 ## R&D PROJECT
 #### 수행중
 - 정부과제, "칩온보드 기술이 적용된 상용화 수준의 실리콘 포토닉스 기반 400Gbps QSFP-DD 광트랜시버 개발", 정보통신기획평가원, 공동연구원, 2023.04.01 ~ 2026.12.31 
@@ -156,13 +156,13 @@ Korea-Japan Government Joint Scholarship, March 2006 - March 2010
 
 ## TECHNOLOGY TRANSFER
 - 권리구분: 특허, 10-202-0159364(픽셀회로, 이를 이용한 표시장치 및 김영현 이의 제조 방법)에 관한 기술이전, 2023.03.14
--->
+{% endcomment %}
 
-<!-- 
+{% comment %}
 ## CITATIONS										    
 [Google Scholar](https://scholar.google.com/citations?user=-X-RZCgAAAAJ&hl=en): 233 citations on Jun 2022   
 [ResearchGate](https://www.researchgate.net/profile/Younghyun_Kim4): 178 citations on Jun 2022  
--->
+{% endcomment %}
 
 ## PUBLICATION
 #### JOURNAL

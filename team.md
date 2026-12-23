@@ -7,14 +7,14 @@ cover-img: "/assets/img/hero/asdl-2601.jpg"
 cover-position: center 28%
 prose-class: team
 ---
-<!-- 
+{% comment %}
 [image](https://user-images.githubusercontent.com/32427749/150480395-9e9eb3b9-28cc-4b5e-b56d-7a91ed5d0162.png)
 ![image](https://user-images.githubusercontent.com/80964488/187574283-b1d4ce28-f398-4d0d-be57-c3e99ea4232e.jpg)
 ![image](https://user-images.githubusercontent.com/32427749/234727826-d155cf17-c6e4-4196-b1c9-6e7d200471e1.png)
 ![image](https://user-images.githubusercontent.com/32427749/234727890-465225ea-94b3-4f07-933d-9b3c0d16b25a.png)
 ![image](https://github.com/yh2424/yh2424.github.io/assets/32427749/ce6cbbf0-5998-4b80-acd3-e16f076e5200)
 
--->
+{% endcomment %}
 
 # Principal Invesigator
 
@@ -23,20 +23,20 @@ prose-class: team
 #### School of Semiconductor Convergence Engineering, BK21 FOUR ERICA-ACE Center, College of Advanced Technology and Convergence, Hanyang University ERICA  [More about me](/people/younghyunkim)   
 #### younghyunkim@hanyang.ac.kr
 
-<!-- 
+{% comment %}
 #### CEO (Founder), YKPhotonics Co., Ltd.  
 #### Technical Advisor (CSO), Fotolynx, Inc.
 #### Technical Advisor, PhotoniSol, Inc.
--->
+{% endcomment %}
  
 ---
-<!-- 
+{% comment %}
 | ![image](https://user-images.githubusercontent.com/32427749/127579757-95fe1d97-7820-4485-acfe-42483abd727e.png) | 김영현, Younghyun Kim, Ph.D. |
--->
+{% endcomment %}
 
-<!-- 
+{% comment %}
 
--->
+{% endcomment %}
 
 
 # Researcher
@@ -233,7 +233,7 @@ prose-class: team
 #### 1st-authored SCIE: [[1]](/2024-08-01-Publication/)
 
 
-<!-- 
+{% comment %}
 # Alumni
 
 ### 김 유신, Yushin Kim
@@ -274,6 +274,6 @@ prose-class: team
 ### Kanchisa Nonthasri 
 #### Master course (M1), graceid@m365.hanyang.ac.kr
 
--->
+{% endcomment %}
 
 ---
